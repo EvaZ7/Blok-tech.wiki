@@ -1,25 +1,25 @@
 ## Concept
 * [Ideas & Concept](https://github.com/EvaZ7/Blok-tech/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Job Stories](https://github.com/EvaZ7/Blok-tech/wiki/story)
+* [Requirements](https://github.com/EvaZ7/Blok-tech/wiki/requirements)
+* [Interface](https://github.com/EvaZ7/Blok-tech/wiki/interface)
+* [Design & Styling](https://github.com/EvaZ7/Blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/EvaZ7/Blok-tech/wiki/git)
+* [Text Editor](https://github.com/EvaZ7/Blok-tech/wiki/editor)
+* [Command Line](https://github.com/EvaZ7/Blok-tech/wiki/cli)
+* [Coding standards](https://github.com/EvaZ7/Blok-tech/wiki/standards)
+* [Linters](https://github.com/EvaZ7/Blok-tech/wiki/linters)
+* [Deployment](https://github.com/EvaZ7/Blok-tech/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/EvaZ7/Blok-tech/wiki/templating)
+* [Database structure](https://github.com/EvaZ7/Blok-tech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/EvaZ7/Blok-tech/wiki/javascript)
+* [Component](https://github.com/EvaZ7/Blok-tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/EvaZ7/Blok-tech/wiki/feedback)
+* [Progress](https://github.com/EvaZ7/Blok-tech/wiki/progress)
+* [Resources](https://github.com/EvaZ7/Blok-tech/wiki/resources)
