@@ -1,4 +1,4 @@
 # Interface
 
-[[https://github.com/EvaZ7/Blok-tech/blob/ed76928c375a5a6f047dd03d30259c041a4ad662/Media/wireframe1.png]]
-[[https://github.com/EvaZ7/Blok-tech/blob/ed76928c375a5a6f047dd03d30259c041a4ad662/Media/wireframe2.png]]
+[[https://github.com/EvaZ7/Blok-tech/blob/26739daa6a560504ea5aacaa39397907458bc7b6/static/media/wireframe1.png]]
+[[https://github.com/EvaZ7/Blok-tech/blob/26739daa6a560504ea5aacaa39397907458bc7b6/static/media/wireframe2.png]]
