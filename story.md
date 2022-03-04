@@ -8,4 +8,5 @@ De job stories:
 4. Wanneer ik ga ontbijten, wil ik dit niet alleen doen, zodat ik de dag gezellig kan beginnen.
 
 ## De Job story waar ik graag verder mee wil werken is nummer 3:
+
 Wanneer ik ergens samen wil gaan eten, wil ik dat we dezelfde smaak hebben, zodat ik naar het juiste restaurant kan gaan.
