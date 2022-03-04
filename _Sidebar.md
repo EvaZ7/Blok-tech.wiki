@@ -11,6 +11,7 @@
 * [Command Line](https://github.com/EvaZ7/Blok-tech/wiki/cli)
 * [Coding standards](https://github.com/EvaZ7/Blok-tech/wiki/standards)
 * [Linters](https://github.com/EvaZ7/Blok-tech/wiki/linters)
+* [Build tools](https://github.com/EvaZ7/Blok-tech/wiki/build)
 * [Deployment](https://github.com/EvaZ7/Blok-tech/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/EvaZ7/Blok-tech/wiki/templating)
