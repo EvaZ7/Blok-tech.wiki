@@ -10,4 +10,4 @@ Ik wil graag de interface van een profiel uitwerken waarin de gebruiker zijn of 
 ## Detail
 
 Een profiel scherm en meerdere schermen waarbij de voorkeuren van de gebruiker kunnen worden ingevuld.
-[[https://github.com/EvaZ7/Blok-tech/blob/26739daa6a560504ea5aacaa39397907458bc7b6/static/media/wireframeschets.pjpeg]]
+[[https://github.com/EvaZ7/Blok-tech/blob/26739daa6a560504ea5aacaa39397907458bc7b6/static/media/wireframeschets.jpeg]]

@@ -23,4 +23,3 @@
 ## Meta 
 * [Feedback](https://github.com/EvaZ7/Blok-tech/wiki/feedback)
 * [Progress](https://github.com/EvaZ7/Blok-tech/wiki/progress)
-* [Resources](https://github.com/EvaZ7/Blok-tech/wiki/resources)
