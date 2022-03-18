@@ -3,16 +3,16 @@
 ## Different hosting services
 
 - <https://cloud.google.com/>
-is alleen op aanvraag en kost flink wat geld dus is niet erg handig om zo voor mijn project te kunnen gebruiken.
+  is alleen op aanvraag en kost flink wat geld dus is niet erg handig om zo voor mijn project te kunnen gebruiken.
 
 - <https://aws.amazon.com/?nc2=h_lg>
-Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.
+  Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.
 
 - <https://www.digitalocean.com/>
-Is ook betaald tenzij je een github student profile hebt dus is een keuze om mee te beginnen.
+  Is ook betaald tenzij je een github student profile hebt dus is een keuze om mee te beginnen.
 
 - <https://devcenter.heroku.com/articles/getting-started-with-nodejs>
-Is gratis en bedoeld voor kleine projecten zoals mijn blok-tech project, kortom dus ideaal.
+  Is gratis en bedoeld voor kleine projecten zoals mijn blok-tech project, kortom dus ideaal.
 
 ## Heroku :u7a7a:
 
