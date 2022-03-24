@@ -18,7 +18,9 @@ Bron: <https://cbea.ms/git-commit/>
 
 ### mijn aanpak
 
-1. Mijn plan is om een aantal shortcuts te gaan gebruiken om aan tegeven wat de commit message doet.
+Mijn aanpak bestaat uit 3 stappen die ik zal gebruiken bij het opstellen van mijn commit messages.
+
+1. Mijn plan is om een aantal shortcuts te gaan gebruiken om aan te geven wat de commit message doet.
 
 - **Add** Voor als ik een een regels code heb toegevoegd
 - **Delete** Voor als een regel of onderdeel heb verwijderd
