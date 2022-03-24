@@ -14,4 +14,4 @@ Bevindingen:
 Plenty of fish is een goed voorbeeld vaan een design wat ik mooi vind om te gebruiken bij het weergeven van mijn profiel voor mijn matching applicatie.
 <https://www.pof.com/nl>
 
-[[https://github.com/EvaZ7/Blok-tech/blob/26739daa6a560504ea5aacaa39397907458bc7b6/static/media/fish.jpeg]]
+[[https://github.com/EvaZ7/Blok-tech/blob/098fc3b2b206e4d3f183c631be5baf2e84a6604e/static/media/fish.png]]

@@ -15,3 +15,7 @@ Zelf heb ik de extentie **colorize**, deze gebruik ik al eventjes. Hij zorgt erv
 ## CLI's and configurations(f.e. prompts, aliases, colors)
 
 Tot nu toe 1 thema geïnstalleerd die mijn terminal wat extra kleurt geeft en een wat donkere achtergrond. Veel valt ook zelf aan te passen in de terminal, maar ik hou hem tot nu toe liever op zijn default.
+
+## Mijn editor nu
+
+[[https://github.com/EvaZ7/Blok-tech/blob/3a3d63ccb82162959e86cb450e527e9f5c2b37e1/static/media/editor.png]]
