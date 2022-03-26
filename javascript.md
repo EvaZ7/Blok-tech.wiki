@@ -16,21 +16,23 @@ Dit roept bij veel beginners met Javacript een hoop verwarring en errors op als 
 Een ander begrip wat nieuw voor mij was is hoisting. Dit is een concept in Javascript waarbij je een functie kan aanroepen nog voordat het gedeclareerd is (GeeksforGeeks, 2021). Dus je hoeft niet eerst bovenaan alle variablen te zetten voordat je functies gaat schrijven. Dit kan je natuurlijk alsnog doen, dit helpt namelijk wel met de netheid en het begrijp van jouw geschreven code.
 
 Dit werkt:
-´´´sh
+
+```sh
 function waveHand(moving){
     console.log(moving);
 }
 waveHand('waving');
 __________________________
 👋
-´´´
+```
 
 Maar dit ook!:
-´´´sh
+
+```sh
 waveHand('waving');
 function waveHand(moving){
     console.log(moving);
 }
 __________________________
 👋
-´´´
+```
