@@ -2,11 +2,11 @@
 
 **Commit early and often!** en daar hou ik mij aan. Ik vind het erg handig om mijn vorig versies te kunnen inzien op GitHub. Zo weet ik wat ik heb veranderd en kan ik dit altijd nog terug aanpassen.
 
-## git commit messages
+## Git commit messages
 
-### research
+### Onderzoek
 
-In de commit message is een patroon (consistentie) en beschrijving erg belangrijk. Volgens dit artikel kan je het beste de volgende drie toevoegen om je commit message op te stellen:
+In de commit message is een patroon (consistentie) en beschrijving erg belangrijk. Volgens dit artikel kan je het beste de volgende drie toevoegen om je commit message op te stellen (CBEAMS, 2021):
 
 1. **Styling** Denk aan hoofdletters, punten, spelling etc. dit maakt een commit message al een stuk netter.
 2. **Content** Wat voor content moet er in een commit message en heel belangrijk... wat niet.
@@ -14,9 +14,7 @@ In de commit message is een patroon (consistentie) en beschrijving erg belangrij
 
 Ook wordt er als tip meegegeven om je commit message niet langer te maken dan 50 tekens om zo verwarring en langdradige commits te voorkomen.
 
-Bron: <https://cbea.ms/git-commit/>
-
-### mijn aanpak
+### Mijn aanpak
 
 Mijn aanpak bestaat uit 3 stappen die ik zal gebruiken bij het opstellen van mijn commit messages.
 
