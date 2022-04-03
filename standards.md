@@ -11,12 +11,12 @@ Ik gebruik graag comments in mijn code, zo weet ik wat het precies doet en kan i
 Als ik een variable declareer dan geefik deze uiteraard een betekenisvolle naam. Ik gebruik hiervoor camelcase om variablen nof duidelijker aan te geven. Een betekenisvolle naam betekent voor mij dat de naam moet aangeven waar het voor is, wat het uitvoert of waar het vandaan komt. De variable moeten ook aan de eis voldoen dat de namen uitspreekbaar zijn, dus geen tekens of cijfers bevatten maar gewone tekst die op deze manier makkelijk terug te vinden is (Chandak, 2021).
 
 ❌  
-```sh 
+```sh
 const 3@header = ...
 ```
 
 ✅
-```sh 
+```sh
 const headerLogin = ...
 ```
 

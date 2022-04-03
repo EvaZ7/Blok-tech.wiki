@@ -25,6 +25,7 @@
 
 - [JavaScript concepts](https://github.com/EvaZ7/Blok-tech/wiki/javascript)
 - [Component](https://github.com/EvaZ7/Blok-tech/wiki/component)
+- [API](https://github.com/EvaZ7/Blok-tech/wiki/api)
 
 ## Meta
 
