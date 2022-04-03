@@ -4,7 +4,7 @@
 
 Een API staat voor Application Programming Interface. Het is een applicatie dat communiceert met een andere applicatie en op deze manier diensten en informatie uitwisseld. API kunnen ook gebruikt worden om coplexiteit te verminderen of het uitbreiden van een functionaliteit, zoals bijvoorbeeld widgets, een app gebruikt dan een API om aan te geven dat hij ook een widget heeft. Tot slot kan een API ook gebruikt worden voor beveiliging, zoals het beschermen van je locatie. Een app zal dan bijvoorbeeld eerst toestemming moeten vragen of het jouw locatie mag hebben (Simply Explained, 2019).
 
-## Mijn API
+## Mijn API's
 
 De API die ik graag in mijn applicatie wil verwerken is een tijd API. Deze geeft de huidige tijd weer, ik heb hiervoor gekozen omdat ik deze dan naast de tijd tijd hoelaat mensen opstaan in hun profiel kan weergeven.
 
@@ -51,3 +51,9 @@ Ik zat te twijfelen tussen 2 verschillende API's die ik hiervoor had gevonden na
   "week_number": 13
 }
 ```
+
+### Maar...
+
+Toen ik verder ging zoeken naar API's ben ik een breakfast API tegengekomen die meer dan 12.000 recepten bevat om te koken en elke keer een nieuwe genereert als je hem refreshed (Sizova, 2022). Dit past perfect bij mijn applicatie en heb ik dus ook toegevoegd.
+
+![](https://miro.medium.com/max/1400/1*Athda0ltBwyg5ank0WeAVw.png)
