@@ -5,7 +5,7 @@
 - <https://cloud.google.com/>
   is alleen op aanvraag en kost flink wat geld dus is niet erg handig om zo voor mijn project te kunnen gebruiken. Het wordt voornamelijk gebrukit door bedrijven is dus voor een schoolproject niet zo handig.
 
-  ![](https://www.citypng.com/public/uploads/preview/hd-google-cloud-storage-logo-png-31631360092igdj01g7mm.png)
+  ![](https://gcloud.devoteam.com/wp-content/uploads/sites/32/2021/08/Google-Cloud-Platform-660x275.jpg)
 
 - <https://aws.amazon.com/?nc2=h_lg>
   Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.Verder is dit wel een van de meest populaire en gebruikte hosting services.
