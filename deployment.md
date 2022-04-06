@@ -8,7 +8,8 @@
   [[https://github.com/EvaZ7/Blok-tech/blob/af6e7afdcf842b18455528cc3a6ed18b27a15fad/static/media/googlecloud.png]]
 
 - <https://aws.amazon.com/?nc2=h_lg>
-  Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.Verder is dit wel een van de meest populaire en gebruikte hosting services.[[https://github.com/EvaZ7/Blok-tech/blob/af6e7afdcf842b18455528cc3a6ed18b27a15fad/static/media/awslogo.png?width=200&height=100]]
+  Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.Verder is dit wel een van de meest populaire en gebruikte hosting services.
+  ![](https://storage.googleapis.com/mist-blog-prod/dist/images/post-images/DigitalOcean-logo.webp)
 
 - <https://www.digitalocean.com/>
   Is ook betaald tenzij je een github student profile hebt dus is een keuze om mee te beginnen. Tussen deze en heroku zat ik het meest te twijfelen, mede doordat ook een aantal klasgenoten hier goed over te spreken waren.
