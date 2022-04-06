@@ -8,5 +8,5 @@ Ik heb ervoor gekozen om de build tool **Sass** te installeren. Ik heb hiervoor 
 
 Ik heb verder ook onderzoek gedaan naar andere build tools voor css zoals **stylus**. Deze werkt net als sass zonder haakjes maar ook zonder puntkommas. Maar kan niet een csss bestand omzetten naar een css bestand wat ik wel erg fijn vind aan sass (Stylus, z.d.).
 
-![](https://w7.pngwing.com/pngs/480/448/png-transparent-stylus-sass-style-sheet-language-less-github-text-logo-monochrome-thumbnail.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Stylus-logo.svg/600px-Stylus-logo.svg.png)
 (Stylus, z.d.)
