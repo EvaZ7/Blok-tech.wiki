@@ -5,16 +5,17 @@
 - <https://cloud.google.com/>
   is alleen op aanvraag en kost flink wat geld dus is niet erg handig om zo voor mijn project te kunnen gebruiken. Het wordt voornamelijk gebrukit door bedrijven is dus voor een schoolproject niet zo handig.
 
-  [[https://github.com/EvaZ7/Blok-tech/blob/af6e7afdcf842b18455528cc3a6ed18b27a15fad/static/media/googlecloud.png]]
+  ![](https://www.citypng.com/public/uploads/preview/hd-google-cloud-storage-logo-png-31631360092igdj01g7mm.png)
 
 - <https://aws.amazon.com/?nc2=h_lg>
   Is meer voor wat grotere projecten bedoeld met andere doeleinden dan project-tech dus niet erg handig.Verder is dit wel een van de meest populaire en gebruikte hosting services.
-  ![](https://storage.googleapis.com/mist-blog-prod/dist/images/post-images/DigitalOcean-logo.webp)
+
+  ![](https://www.itechh.ne.jp/blog/images/aws-logo-1200bnr.jpg)
 
 - <https://www.digitalocean.com/>
   Is ook betaald tenzij je een github student profile hebt dus is een keuze om mee te beginnen. Tussen deze en heroku zat ik het meest te twijfelen, mede doordat ook een aantal klasgenoten hier goed over te spreken waren.
 
-  [[https://github.com/EvaZ7/Blok-tech/blob/af6e7afdcf842b18455528cc3a6ed18b27a15fad/static/media/digitalocean.png]]
+  ![](https://storage.googleapis.com/mist-blog-prod/dist/images/post-images/DigitalOcean-logo.webp)
 
 - <https://devcenter.heroku.com/articles/getting-started-with-nodejs>
   Is gratis en bedoeld voor kleine projecten zoals mijn blok-tech project, kortom dus ideaal. Waarom? lees dat hieronder verder.
