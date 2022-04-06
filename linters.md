@@ -24,7 +24,11 @@ De tweede linter die ik heb geïnstalleerd is **markdownlint**. Ik heb deze geko
 [[https://github.com/EvaZ7/Blok-tech/blob/8b591a0dea8b215585d1681b43a03d4481e78d0a/static/media/vsicon.png]]
 (앤, 2019)
 
-Als formatter heb ik gekozen voor **Prettier**. Ik heb hiervoor gekozen omdat hij niet alleen de vaakst gebruikte formatter is maar hij werkt ook voor zowel mijn HTML, JavaScript, CSS als markdown. Erg makkelijk te gebruiken met het command: .
+Als formatter heb ik gekozen voor **Prettier**. Ik heb hiervoor gekozen omdat hij niet alleen de vaakst gebruikte formatter is maar hij werkt ook voor zowel mijn HTML, JavaScript, CSS als markdown. Erg makkelijk te gebruiken met het command:
+
+```sh
+npx prettier --write .
+```
 
 Ik heb ook nog gekeken naar een andere formatter genaamd **beautify** maar heb toch voor prettier gekozen aangezien deze meer stars en downloads heeft, daarnaast is beautify 5 jaar terug voor het laatst geupdate en prettier 3 maanden terug (Potter, z.d.).
 

@@ -8,7 +8,7 @@ Verder installeer in voornamelijk packages of dingen zoals linters met de cli of
 ## Mijn meest gebruikte command lines
 
 ```sh
-git add . 
+git add .
 git commit -m 'message'
 git push .
 git clone

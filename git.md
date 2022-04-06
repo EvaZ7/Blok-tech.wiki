@@ -25,7 +25,7 @@ Mijn aanpak bestaat uit 3 stappen die ik zal gebruiken bij het opstellen van mij
 - **Change** Voor als ik een onderdeel heb veranderd
 
 2. Wat ik heb aangepast, duse welke functie, styling etc van welk onderdeel.
-_b.v. styling of header_
+   _b.v. styling of header_
 
 3. Waar zit de verandering, dus welk document heb ik iets in aangepast.
-_b.v. app.js of css_
+   _b.v. app.js of css_
