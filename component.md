@@ -10,7 +10,7 @@ In mijn applicatie heb ik progressive enhancement toegepast door als eerst een f
 
 Verder heb ik voor mijn applicatie mijn media queries zo ingesteld dat het het in en uit zoomen op devices mogelijk is. Als ik namelijk verdere attributen hieraan zou toevogen is dit in en uit zoomen op devices niet meer mogelijk (Tse, 2017). Dit kan natuurlijk niet en op deze manier sluit je ook een hoop mensen uit.
 
-Tot slot heb ik als JavaScript disabled is voor bepaalde browsers ervoor gezorgt dat het hamburgermenu nog steeds bereikbaar is door een *<noscript>* tag toe te voegen met daarin een menu dat wel uitgeklapt blijft mocht JavaScript uitstaan. Deze heb ik zo gemaakt met css dat hij niet nog eens extra zichtbaar naast het menu op de desktop version dat al standaard uitgeklapt is.
+Tot slot heb ik als JavaScript disabled is voor bepaalde browsers ervoor gezorgt dat het hamburgermenu nog steeds bereikbaar is door een _<noscript>_ tag toe te voegen met daarin een menu dat wel uitgeklapt blijft mocht JavaScript uitstaan. Deze heb ik zo gemaakt met css dat hij niet nog eens extra zichtbaar naast het menu op de desktop version dat al standaard uitgeklapt is.
 
 [[https://github.com/EvaZ7/Blok-tech/blob/d2580586a53f2fce6565bd7c409c07c94cd449b6/static/media/enhancement.png]]
 (Tse, 2017)

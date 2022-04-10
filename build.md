@@ -8,7 +8,7 @@ Ik heb ervoor gekozen om de build tool **Sass** te installeren. Ik heb hiervoor 
 
 ## Stylus
 
-Ik heb verder ook onderzoek gedaan naar andere build tools voor css zoals **stylus**. Deze werkt net als sass zonder haakjes maar ook zonder puntkommas. Maar kan niet een csss bestand omzetten naar een css bestand wat ik wel erg fijn vind aan sass (Stylus, z.d.). Daarnaast wordt sass ook veel vaker (per week) gedownload dan stylus. 
+Ik heb verder ook onderzoek gedaan naar andere build tools voor css zoals **stylus**. Deze werkt net als sass zonder haakjes maar ook zonder puntkommas. Maar kan niet een csss bestand omzetten naar een css bestand wat ik wel erg fijn vind aan sass (Stylus, z.d.). Daarnaast wordt sass ook veel vaker (per week) gedownload dan stylus.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Stylus-logo.svg/600px-Stylus-logo.svg.png)
 (Stylus, z.d.)
